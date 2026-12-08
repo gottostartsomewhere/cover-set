@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cover Set: shoot schedules from the script, inside Jira</title>
+  <meta name="description" content="Cover Set reads a screenplay, lays out the strip board in Jira, and gives you a new plan when an actor drops out, a location falls through or it rains.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="holder">
+    <div class="wrap">
+      <nav aria-label="Site">
+        <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f1efe8" d="M2 3h20v18H2z"/><path fill="#191a1c" d="M3 4h18v16H3z"/><path fill="#fbfaf4" d="M4 5h3v14H4z"/><path fill="#f6d44d" d="M8 5h3v14H8z"/><path fill="#8fbbe8" d="M13 5h3v14h-3z"/><path fill="#8cc97b" d="M17 5h3v14h-3z"/></svg>Cover Set</a>
+        <span class="links"><a href="#try">Try it</a><a href="#ai">Rovo and MCP</a><a href="privacy/">Privacy</a><a href="support/">Support</a></span>
+      </nav>
+      <div class="hero">
+        <div>
+          <h1>Plan the shoot from the script. Replan it when the day falls apart.</h1>
+          <p class="lede">Cover Set is a strip board, call sheets and a replanner that live in your Jira project.</p>
+          <p class="define">A cover set is the indoor set a crew keeps ready in case it rains. This app is the same idea for the whole schedule.</p>
+          <p class="cta"><a class="button light" href="#try">Try it in ten minutes</a><a class="button ghost" href="#what">What it does</a></p>
+        </div>
+        <div class="board" aria-hidden="true">
+          <i style="--c:var(--day-ext);--h:86%;--d:0ms"></i>
+          <i style="--c:var(--day-ext);--h:99%;--d:35ms"></i>
+          <i style="--c:var(--day-ext);--h:89%;--d:70ms"></i>
+          <i style="--c:var(--night-ext);--h:99%;--d:105ms"></i>
+          <i class="k" style="--h:100%;--d:140ms"></i>
+          <i style="--c:var(--magic);--h:96%;--d:175ms"></i>
+          <i style="--c:var(--day-int);--h:86%;--d:210ms"></i>
+          <i style="--c:var(--day-int);--h:86%;--d:245ms"></i>
+          <i style="--c:var(--day-int);--h:88%;--d:280ms"></i>
+          <i style="--c:var(--night-int);--h:99%;--d:315ms"></i>
+          <i style="--c:var(--night-int);--h:90%;--d:350ms"></i>
+          <i class="k" style="--h:100%;--d:385ms"></i>
+          <i style="--c:var(--day-ext);--h:78%;--d:420ms"></i>
+          <i style="--c:var(--day-ext);--h:77%;--d:455ms"></i>
+          <i style="--c:var(--day-ext);--h:97%;--d:490ms"></i>
+          <i style="--c:var(--day-ext);--h:88%;--d:525ms"></i>
+          <i style="--c:var(--magic);--h:87%;--d:560ms"></i>
+          <i style="--c:var(--night-ext);--h:92%;--d:595ms"></i>
+          <i class="k" style="--h:100%;--d:630ms"></i>
+          <i style="--c:var(--magic);--h:91%;--d:665ms"></i>
+          <i style="--c:var(--day-int);--h:97%;--d:700ms"></i>
+          <i style="--c:var(--night-int);--h:77%;--d:735ms"></i>
+          <i style="--c:var(--day-int);--h:75%;--d:770ms"></i>
+          <i style="--c:var(--day-int);--h:86%;--d:805ms"></i>
+          <i style="--c:var(--day-int);--h:81%;--d:840ms"></i>
+          <i class="k" style="--h:100%;--d:875ms"></i>
+          <i style="--c:var(--day-ext);--h:76%;--d:910ms"></i>
+          <i style="--c:var(--day-ext);--h:74%;--d:945ms"></i>
+          <i class="k" style="--h:100%;--d:980ms"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="sheet" id="what" aria-labelledby="what-h">
+      <p class="kicker">Long Way Home, the sample script</p>
+      <h2 id="what-h">What it does</h2>
+      <hr class="rule">
+      <ol class="strips">
+        <li style="--c: var(--day-int)"><span class="no">1</span><div class="text"><h3>Reads the script</h3><p>Paste a screenplay or open a Final Draft, Fountain or plain text file. Cover Set finds the scenes, sets, cast and page lengths, and shows each scene as written when you click its strip.</p></div></li>
+        <li style="--c: var(--day-ext)"><span class="no">2</span><div class="text"><h3>Lays out the strip board</h3><p>Scenes grouped by location, exteriors in daylight, night scenes after dark, dawn and dusk at the right hour for your city, lunch inside six hours, and 11 hours of rest for the crew.</p></div></li>
+        <li style="--c: var(--magic)"><span class="no">3</span><div class="text"><h3>Replans in seconds</h3><p>Say an actor is out, a location fell through, it will rain, or a day is lost. You get up to three ways out with what each one costs, previewed on the board before anything changes.</p></div></li>
+        <li style="--c: var(--night-int)"><span class="no">4</span><div class="text"><h3>Prints call sheets</h3><p>Crew and cast calls, on-set times, sunrise and sunset, notes from the production office, and a weather cover: the interiors to shoot instead if rain stops the exteriors.</p></div></li>
+        <li style="--c: var(--night-ext)"><span class="no">5</span><div class="text"><h3>Writes the Day Out of Days</h3><p>Which actor starts, works, finishes or is held on each shoot day, with work and hold totals. It follows every replan.</p></div></li>
+        <li style="--c: var(--day-ext)"><span class="no">6</span><div class="text"><h3>Keeps Jira true</h3><p>Each scene can become a work item due on its shoot day. Accepting a replan moves the due dates and comments why. The last change can be undone, due dates included.</p></div></li>
+        <li style="--c: var(--day-int)"><span class="no">7</span><div class="text"><h3>Answers in Rovo, and in your own AI tools</h3><p>The Cover Set agent reads the schedule, proposes a replan and applies the one you pick. The same tools are offered over MCP to Claude, Cursor and other clients.</p></div></li>
+        <li style="--c: var(--night-int)"><span class="no">8</span><div class="text"><h3>Shows up in Rovo Search</h3><p>Once an admin connects it, the schedule and every call sheet are in Rovo Search and Rovo Chat, so anyone on the shoot can ask "what's the crew call on Friday?" from anywhere on the site.</p></div></li>
+      </ol>
+      <p style="margin-top: 18px">The scheduling is plain code, not a language model. The same question always gets the same answer, and nobody pays for tokens.</p>
+      <figure class="shot"><img src="img/board.jpg" width="1840" height="900" alt="The strip board for the sample script: four shoot days of coloured strips, one per scene, with the cast down the side and the start time of each scene." loading="lazy"><figcaption>The strip board for the sample script. Yellow is day exterior, blue night interior, green night exterior, pink dawn or dusk.</figcaption></figure>
+    </section>
+
+    <section class="sheet" id="try" aria-labelledby="try-h">
+      <p class="kicker">Call sheet, day 1 of 1</p>
+      <h2 id="try-h">Try it in ten minutes</h2>
+      <hr class="rule">
+      <table class="calls">
+        <thead><tr><th>Time</th><th>Step</th><th>What to do</th></tr></thead>
+        <tbody>
+          <tr><td>09:00</td><td>Install</td><td>Install Cover Set on a Jira Cloud site where you are an admin, and accept the permissions it asks for.</td></tr>
+          <tr><td>09:01</td><td>Open the tab</td><td>Open any Jira project. <b>Cover Set</b> is one of the project's tabs, or under <b>More</b> when the tabs don't all fit.</td></tr>
+          <tr><td>09:02</td><td>Load a script</td><td>Press <b>Use the sample script</b>, a short brand film written for this app, or open your own Final Draft, Fountain or text file. A strip appears for every scene as it is read.</td></tr>
+          <tr><td>09:03</td><td>Schedule it</td><td>Pick the first shoot day and the city, then <b>Schedule the shoot</b>. The board is dealt out in a few seconds.</td></tr>
+          <tr><td>09:04</td><td>Break the day</td><td>Above the board, choose <b>An actor is out</b>, pick Maya and a day, and press <b>Show me the options</b>. Click an option to see it on the board.</td></tr>
+          <tr><td>09:05</td><td>Accept one</td><td>The strips move and the totals change. <b>Undo</b> takes it back.</td></tr>
+          <tr><td>09:06</td><td>Paperwork</td><td>Click <b>Call sheet</b> at the end of any day, then <b>Day out of days</b> at the top. Both print.</td></tr>
+          <tr><td>09:07</td><td>Jira</td><td>Press <b>Create work items for scenes</b>. Each scene gets a work item due on its shoot day, and the next replan moves the dates.</td></tr>
+          <tr><td>09:08</td><td>Ask Rovo</td><td>Open Rovo, pick the <b>Cover Set</b> agent, and ask "Maya is sick on Tuesday, what are my options?"</td></tr>
+          <tr><td>09:10</td><td>Wrap</td><td><b>Start over</b> clears the board and everything Cover Set stored for the project.</td></tr>
+        </tbody>
+      </table>
+      <figure class="shot"><img src="img/replan.jpg" width="1840" height="900" alt="Maya is out on Wednesday 13 January. Three ways out are listed with the scenes moved, shoot days, last day, company moves and hold days for each, above the board showing the chosen one." loading="lazy"><figcaption>Step 09:04. Maya is out on Wednesday, and Cover Set offers three ways out, each with what it costs.</figcaption></figure>
+      <figure class="shot"><img src="img/paperwork.jpg" width="1840" height="900" alt="Day 1's call sheet with crew call 11:05, sun times, a note from the production office and the scene order, next to the Day Out of Days showing Maya, Ines and Harris held for one day each." loading="lazy"><figcaption>Step 09:06. The call sheet for day 1, and the Day Out of Days after that replan.</figcaption></figure>
+      <div class="cover">
+        <h3>Weather cover</h3>
+        <p>If Rovo is off on your site, everything above except the agent works without it. Rovo Search and the MCP tools each need one switch from a site admin, described below.</p>
+      </div>
+    </section>
+
+    <section class="sheet" id="ai" aria-labelledby="ai-h">
+      <p class="kicker">Rovo, Teamwork Graph and MCP</p>
+      <h2 id="ai-h">Ask about the shoot from anywhere</h2>
+      <hr class="rule">
+      <div class="pair">
+        <div>
+          <h3>Find it in Rovo Search</h3>
+          <p>Cover Set can put each shoot's schedule and call sheets into Atlassian's Teamwork Graph, where Rovo Search and Rovo Chat find them like any other page. A site admin turns it on once:</p>
+          <ol>
+            <li>In admin.atlassian.com, open <b>Apps</b>, then <b>Sites</b>, pick the site, then <b>Connected apps</b>.</li>
+            <li>Open <b>Cover Set</b>, then <b>Connections</b>, and click <b>Connect</b>.</li>
+          </ol>
+          <p>Only people who can browse the Jira project see a shoot's documents. A project that more than 500 people can browse is left out rather than shown to the whole site. Disconnecting removes everything Cover Set put in.</p>
+        </div>
+        <div id="mcp">
+          <h3>Use it from other AI tools (MCP)</h3>
+          <p>The agent's five tools are also offered over Atlassian's MCP server, for Claude, Cursor and any other MCP client. A site admin switches them on:</p>
+          <ol>
+            <li>In admin.atlassian.com, open <b>Apps</b>, then <b>Sites</b>, pick the site, then <b>Connected apps</b>.</li>
+            <li>Open <b>Cover Set</b>, then <b>Tools</b>, and switch the tools on.</li>
+          </ol>
+          <p>Then add this server to your AI tool. It opens an Atlassian sign-in, and every call runs as you, with your own Jira permissions.</p>
+          <code class="addr">https://mcp.atlassian.com/forge/LISTING_APP_ID</code>
+          <p><a href="skills/cover-set/SKILL.md">The Cover Set skill</a> teaches the AI tool to read the schedule first, show the trade-offs, and never apply a replan until someone picks one. It is open source and works in any tool that takes Agent Skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" aria-labelledby="limits-h">
+      <div class="pair">
+        <div>
+          <h2 id="limits-h">Limits</h2>
+          <ul style="margin-top: 14px">
+            <li>One shoot per Jira project, up to 100 scenes and 60 dates.</li>
+            <li>The shoot week is set when the board is made. To change it, start over.</li>
+            <li>Undo takes back the last change only.</li>
+            <li>PDF scripts can't be read. Export the script as Final Draft, Fountain or plain text.</li>
+            <li>Shooting times are estimates from page length. Click a strip to correct a scene.</li>
+            <li>Sunrise and sunset are worked out for the city. There is no weather feed: you tell it about the rain.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Where the data stays</h2>
+          <p style="margin-top: 14px">Cover Set runs on Atlassian's own compute and storage and sends nothing to any other server. Your schedules stay in the same region as your Jira site. There are no accounts, analytics or ads.</p>
+          <p><a href="privacy/">Read the privacy policy</a> for exactly what is kept and for how long.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Cover Set, a shoot scheduler for Jira.</span>
+      <span class="links"><a href="privacy/">Privacy</a><a href="support/">Support</a><a href="skills/cover-set/SKILL.md">Skill file</a></span>
+    </div>
+  </footer>
+</body>
+</html>

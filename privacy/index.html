@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy: Cover Set</title>
+  <meta name="description" content="What Cover Set reads, what it keeps, where it keeps it and for how long.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body class="plain">
+  <header class="holder">
+    <div class="wrap">
+      <nav aria-label="Site">
+        <a class="brand" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f1efe8" d="M2 3h20v18H2z"/><path fill="#191a1c" d="M3 4h18v16H3z"/><path fill="#fbfaf4" d="M4 5h3v14H4z"/><path fill="#f6d44d" d="M8 5h3v14H8z"/><path fill="#8fbbe8" d="M13 5h3v14h-3z"/><path fill="#8cc97b" d="M17 5h3v14h-3z"/></svg>Cover Set</a>
+        <span class="links"><a href="../#try">Try it</a><a href="../#ai">Rovo and MCP</a><a href="./" aria-current="page">Privacy</a><a href="../support/">Support</a></span>
+      </nav>
+      <div class="hero">
+        <div>
+          <h1>Privacy policy</h1>
+          <p class="lede">Your shoot stays inside your Atlassian site.</p>
+          <p class="define">Last updated 8 December 2026.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="sheet doc">
+      <p>This policy covers Cover Set, an app for Jira Cloud built on Atlassian Forge. It says what Cover Set reads, what it keeps, where, who can see it, and how to delete it.</p>
+
+      <h2>What Cover Set reads</h2>
+      <ul>
+        <li><b>The script you paste or open.</b> It is read on Atlassian's servers to find the scenes, sets, characters and page lengths. The file itself is not kept.</li>
+        <li><b>Your permissions in the project</b>, to decide whether you may change the board or only look at it.</li>
+        <li><b>When you ask it to</b>, it creates work items for scenes, sets their due dates and adds comments in that project. It does this as you.</li>
+        <li><b>Only when a site admin connects it to Rovo Search</b>: the list of people who can browse the project. Cover Set keeps their Atlassian account IDs, so that only they can find the shoot in Rovo. It does not keep names or email addresses.</li>
+      </ul>
+
+      <h2>What it keeps</h2>
+      <p>For each Jira project with a board:</p>
+      <ul>
+        <li>Scene headings, set and location names, character names, page lengths and the words of each scene (up to 2,500 characters a scene).</li>
+        <li>The schedule and its settings: dates, city, crew call, the longest day.</li>
+        <li>Notes your team types on call sheets.</li>
+        <li>A list of changes with their times, the board as it was before the last change (for Undo), and the last replan options offered.</li>
+        <li>The keys of the work items it created.</li>
+      </ul>
+      <p>When it is connected to Rovo Search, it also writes the schedule and one call sheet per day into Atlassian's Teamwork Graph, and keeps a fingerprint of the reader list so it notices when access changes.</p>
+
+      <h2>Where it is kept</h2>
+      <p>Everything is in Atlassian's Forge hosted storage, which is encrypted and held in the same region as your Jira site. Teamwork Graph documents are held by Atlassian under your organisation's agreement with Atlassian. Cover Set has no servers of its own.</p>
+
+      <h2>What leaves your site</h2>
+      <p>Nothing. Cover Set sends no data to any server outside Atlassian. It has no analytics, tracking, cookies or ads, and it does not send your script to any AI model. Its scheduling is ordinary code. When you use the Cover Set agent in Rovo or its tools over MCP, those requests go through Atlassian's own services. Your data is not sold or shared.</p>
+
+      <h2>Who can see it</h2>
+      <ul>
+        <li>People who can browse the Jira project can see its board, call sheets and Day Out of Days.</li>
+        <li>Changing the board needs permission to edit work items in that project.</li>
+        <li>The Rovo agent and the MCP tools run as the person who is signed in, with that person's own Jira permissions.</li>
+        <li>In Rovo Search, a shoot's documents are visible only to people who can browse its project. A project that more than 500 people can browse is left out.</li>
+      </ul>
+
+      <h2>Error logs</h2>
+      <p>When something fails, Atlassian's Forge platform keeps a log that the developer can read to fix it. Cover Set writes counts, project IDs and error messages there. It does not write scripts, schedules or notes.</p>
+
+      <h2>How long it is kept, and how to delete it</h2>
+      <ul>
+        <li><b>Start over</b> on the board deletes everything Cover Set kept for that project, straight away.</li>
+        <li>Disconnecting Cover Set from Rovo Search in admin.atlassian.com removes every document it put in the Teamwork Graph.</li>
+        <li>If Cover Set is uninstalled, Atlassian keeps the app's storage for 28 days so it can be recovered, then deletes it. See Atlassian's <a href="https://developer.atlassian.com/platform/forge/storage-reference/hosted-storage-data-lifecycle/">Forge data lifecycle</a>.</li>
+        <li>Work items and comments Cover Set created are ordinary Jira data. They stay until you delete them in Jira.</li>
+      </ul>
+
+      <h2>Changes to this policy</h2>
+      <p>If Cover Set starts reading or keeping anything new, this page will say so and the date at the top will change before that version is released.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy: see <a href="../support/">Support</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Cover Set, a shoot scheduler for Jira.</span>
+      <span class="links"><a href="./">Privacy</a><a href="../support/">Support</a><a href="../skills/cover-set/SKILL.md">Skill file</a></span>
+    </div>
+  </footer>
+</body>
+</html>
