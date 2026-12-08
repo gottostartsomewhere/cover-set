@@ -33,7 +33,7 @@ Only use dates, names and scene numbers that appear in this result. Never invent
 
 ## Answering questions about a day
 
-For "what are we shooting tomorrow", "who is called", "what time is crew call", or "when is sunset", call `call-sheet` with `date` as `YYYY-MM-DD`. It gives crew call, each actor's call and on-set time, the scenes in order with times (`lunchBefore` marks the scene that follows lunch), sunrise, sunset, lunch, wrap, the production office's `notes` for the day and what comes next. Keep the answer short; people read it standing on set.
+For "what are we shooting tomorrow", "who is called", "what time is crew call", or "when is sunset", call `call-sheet` with `date` as `YYYY-MM-DD`. It gives crew call, each actor's call and on-set time, the scenes in order with times (`lunchBefore` marks the scene that follows lunch), sunrise, sunset, lunch, wrap, the production office's `notes` for the day and what comes next. `needs` lists what each department brings (`label` such as Props, Wardrobe or Special effects, then `items` with the `scenes` that use each), so it also answers "what props do we need on Tuesday?". Keep the answer short; people read it standing on set.
 
 ## If it rains
 
