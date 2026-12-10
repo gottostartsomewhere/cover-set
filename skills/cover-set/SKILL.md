@@ -77,7 +77,7 @@ Messages and the `day` field write dates the way a call sheet does ("Fri 11 Dec"
 
 ## If the tools are missing
 
-The tools appear only when a site admin has switched them on (admin.atlassian.com > Apps > Sites > the site > Connected apps > Cover Set > Tools) and the client has this server added:
+The tools appear only when a site admin has switched them on (admin.atlassian.com > Apps > Sites > the site > Connected apps > Cover Set > Details tab > Tools > Enable tools) and the client has this server added:
 
 ```
 https://mcp.atlassian.com/forge/a9fd8f84-4a5a-4d13-986b-a0eeea2501cd
